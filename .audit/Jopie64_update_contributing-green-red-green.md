@@ -4,5 +4,5 @@
 
 Submitted by: @Jopie64
 Date: 2026-12-20
-Related issue(s): TBD (fork review PR; open upstream issue before submitting)
+Related issue(s): #100
 Branch: Jopie64:update_contributing-green-red-green
